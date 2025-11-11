@@ -1,0 +1,66 @@
+body {
+    background-color: #f8f9fa; 
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh; /* Garante que o footer fique no final */
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; /* Permite que o conteúdo principal ocupe o espaço restante */
+}
+
+/* Header/Navbar */
+.bg-dark {
+    background-color: #1f2833 !important; /* Azul marinho escuro/quase preto */
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Card de Produto */
+.card {
+    border: 1px solid #dee2e6;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 250px; /* Aumentei um pouco a altura para as imagens */
+    object-fit: cover;
+    padding: 10px; /* Um pequeno padding para parecer mais 'limpo' */
+}
+
+.btn-primary {
+    background-color: #007bff; /* Azul primário */
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* QR Code Simulado */
+#pagamentoModal .modal-body div:has(img) {
+    /* Estilo para centralizar e dar destaque ao QR Code */
+    width: 200px; 
+    height: 200px;
+    margin: 0 auto;
+    border: 5px solid #28a745; /* Borda verde de sucesso */
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Footer (Rodapé) */
+footer {
+    background-color: #1f2833 !important; 
+    color: #ced4da;
+    font-size: 0.9rem;
+}
